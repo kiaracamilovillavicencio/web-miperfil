@@ -8,8 +8,9 @@
   
   <style>
     .nombre {
-    font-family: 'Great Vibes', cursive;   /* Fuente estilo lettering */
-    font-size: 60px;                       /* Más grande para destacar */
+    font-family: 'Great Vibes', cursive;   
+    font-size: 60px;                       
+    
     font-weight: normal;
     text-align: center;
     -webkit-background-clip: text;
